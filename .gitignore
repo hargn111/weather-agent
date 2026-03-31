@@ -1,0 +1,5 @@
+.env
+.env.weatherapi
+__pycache__/
+*.pyc
+.venv/
